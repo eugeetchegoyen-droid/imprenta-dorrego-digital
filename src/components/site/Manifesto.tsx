@@ -31,7 +31,7 @@ export function Manifesto() {
               Más de <span className="gold-text">70 años</span> de
               soluciones gráficas. Un oficio que se{" "}
               <span>reinventa</span> con cada tecnología —
-              sin perder la precisión que nos define.
+              sin perder el profesionalismo que nos define.
             </p>
             <p className="mt-10 max-w-2xl text-base leading-relaxed text-muted-foreground md:text-lg">
               Somos una empresa dedicada a proveer soluciones gráficas desde
